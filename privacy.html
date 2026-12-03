@@ -26,41 +26,66 @@
     <main class="card">
       <span class="pill">Privacy Policy</span>
       <h1>Nalo 개인정보처리방침</h1>
-      <p class="meta">최종 수정일: 2026년 11월 29일</p>
+      <p class="meta">최종 수정일: 2026년 12월 3일</p>
 
       <p>
-        Nalo(이하 “앱”)는 사용자의 개인정보를 소중하게 생각하며, 별도의 회원가입이나 외부 서버 데이터 수집 없이
-        기기 내에서 안전하게 동작합니다.
+        Nalo는 회원가입 없이 사용할 수 있습니다. 일정·미리알림과 설정은 기본적으로 기기에 저장합니다.
+        iPhone에 연결한 캘린더 계정과 동기화하거나 클라우드 백업을 이용하면, 선택한 서비스에도 해당 데이터가 전송됩니다.
       </p>
 
-      <h2>1. 수집하는 개인정보</h2>
+      <h2>1. 데이터 처리 및 기기 권한</h2>
+      <p>개발자는 일정, 미리알림, 계정 정보 또는 백업을 개발자 서버에 수집하거나 보관하지 않습니다. 앱에는 광고·추적 SDK가 없습니다. 다음 기기 권한은 사용자가 허용한 기능에 쓰입니다.</p>
+      <ul>
+        <li><strong>캘린더 및 미리알림</strong> — iOS의 EventKit을 통해 연결한 계정의 항목을 달력과 위젯에 표시하고, 사용자가 요청한 생성·편집·완료·삭제를 반영합니다. 계정 항목의 변경은 해당 계정(iCloud, Google, Outlook 등)과 동기화될 수 있습니다.</li>
+        <li><strong>알림</strong> — 사용자가 설정한 시간에 기기에서 일정과 미리알림의 로컬 알림을 표시합니다.</li>
+      </ul>
+
+      <h2>2. 기기 저장과 최근 변경</h2>
       <p>
-        앱은 이름, 이메일, 전화번호, 기기 식별자 등 어떠한 개인정보도 개발자 서버로 수집, 저장 또는 전송하지 않습니다.
-        또한 제3자 광고 또는 추적(Tracking) SDK를 사용하지 않습니다.
+        Nalo에 저장한 항목, 목록 및 설정은 기기 내 저장소에 보관합니다. 위젯 표시에는 앱과 위젯의 공유 저장소를 사용합니다.
+        실행 취소와 복원을 위한 최근 변경 기록은 앱 전용 저장소에 보관합니다. 기본 용량은 30MB이며,
+        설정에서 한도를 바꿀 수 있습니다. 한도에 도달하면 오래된 기록부터 정리하므로 보관 기간은 변경량에 따라 달라집니다.
       </p>
 
-      <h2>2. 기기 권한 사용 목적</h2>
-      <p>앱은 아래 iOS 권한을 오직 사용자의 명시적 동의 하에 기기 내 기능 제공 목적으로만 사용합니다.</p>
+      <h2>3. 선택한 클라우드에 백업할 때</h2>
+      <p>
+        백업 파일에는 Nalo에 저장한 일정·미리알림과 목록, 설정, 최근 변경 기록이 들어갑니다.
+        항목에 입력한 제목·메모, 날짜와 시간, 장소·좌표, 반복 규칙, 알림 및 완료 상태가 포함될 수 있습니다.
+        최근 변경에는 Nalo로 수정하거나 삭제한 시스템 계정 항목의 변경 전후 내용, 목록·계정 이름과 항목 식별자도 남을 수 있습니다.
+        복원은 Nalo의 로컬 항목과 기록을 병합하고 설정을 적용합니다. 연결한 계정 전체를 다시 쓰거나 과거의 삭제를 재실행하지 않습니다.
+      </p>
       <ul>
-        <li><strong>캘린더 접근 권한 (EventKit)</strong>: 아이폰에 연결된 캘린더(iCloud, Google, Outlook 등)의 일정을 표시하고 양방향 편집·동기화하기 위해 사용합니다.</li>
-        <li><strong>미리알림 접근 권한 (EventKit)</strong>: 아이폰 기본 미리알림 항목을 달력 및 위젯에 함께 표시하고 완료 상태를 동기화하기 위해 사용합니다.</li>
-        <li><strong>알림 권한 (UserNotifications)</strong>: 사용자가 설정한 일정·미리알림 시간에 로컬 알림을 발송하기 위해 사용합니다.</li>
+        <li><strong>파일로 저장</strong> — 사용자가 고른 위치에 JSON 백업 파일을 저장합니다. 파일 앱에서 클라우드 위치를 선택하면 해당 제공업체가 파일을 받습니다. 파일에 접근 권한이 있는 사람은 백업 내용을 읽을 수 있습니다.</li>
+        <li><strong>iCloud Drive</strong> — 자동 백업을 켜고 폴더를 지정하면 변경이 있는 날 앱을 사용할 때 Apple의 iCloud Drive에 저장합니다. 같은 설치에서 해당 폴더에 만든 자동 백업은 최근 3개가 업로드된 것을 확인한 뒤 이전 파일을 정리합니다.</li>
+        <li><strong>Google Drive</strong> — 사용자가 Google에 로그인해 백업을 연결할 때 파일 단위 권한(<code>drive.file</code>)을 요청합니다. Nalo는 Google이 제공한 계정 식별자와 이메일로 연결된 계정을 구분하고 표시합니다. Google Sign-In은 인증 정보를 iOS 키체인으로 관리합니다. Nalo는 Drive API로 앱이 만든 백업을 저장·조회·복원하고 이전 백업을 정리합니다.</li>
+      </ul>
+      <p>
+        Google Drive 자동 백업은 변경이 있는 날 앱을 사용할 때 <strong>내 드라이브 → Nalo 백업</strong>에 저장합니다.
+        Google은 백업 파일과 파일 관리에 필요한 기기 이름, 설치별 임의 식별자, 항목 수, 무결성 확인값 등의 메타데이터를 받습니다.
+        Nalo는 업로드를 확인한 뒤 같은 기기 설치에서 직접 만든 백업 중 최근 3개를 남기고 이전 파일을 Drive 휴지통으로 옮깁니다.
+        파일의 실제 보관과 복구 가능 여부는 사용자의 삭제·공유 설정 및 해당 클라우드 서비스의 정책에도 따릅니다.
+      </p>
+      <p>
+        Nalo는 사용자가 요청한 계정 연결, 백업 및 복원 기능을 제공하기 위해 Google API 데이터를 사용합니다.
+        Google API에서 받은 정보의 사용과 다른 앱으로의 전송에는 제한적 사용(Limited Use) 요건을 포함한
+        <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 준수합니다.
+      </p>
+
+      <h2>4. 백업 중지, 연결 해제 및 삭제</h2>
+      <ul>
+        <li>Nalo의 <strong>설정 → 백업 및 복원</strong>에서 자동 백업을 끌 수 있습니다. Google Drive의 <strong>이 기기의 연결 해제</strong>는 이 iPhone의 Nalo에서 Google 계정을 로그아웃합니다. Google 계정에 부여한 접근 권한을 철회하려면 <a href="https://myaccount.google.com/connections">Google 계정의 서드 파티 연결 관리</a>를 이용하세요.</li>
+        <li>이미 저장한 백업은 사용자가 선택한 계정에 남습니다. 파일 앱이나 각 서비스에서 해당 백업을 삭제하고, 즉시 영구 삭제하려면 iCloud Drive의 ‘최근 삭제된 항목’ 또는 Google Drive의 ‘휴지통’에서 해당 파일을 다시 삭제하세요.</li>
+        <li>앱을 삭제하면 iOS가 기기의 앱 데이터를 정리합니다. 외부 캘린더·미리알림 계정의 원본과 클라우드 백업은 해당 서비스에서 별도로 관리할 수 있습니다.</li>
       </ul>
 
-      <h2>3. 데이터 보관 및 삭제</h2>
-      <ul>
-        <li>앱 내 생성된 로컬 일정, 카테고리 및 환경설정은 사용자의 기기(iOS App Group 로컬 저장소)에만 보관됩니다.</li>
-        <li>앱을 삭제하면 기기 내 로컬 데이터는 즉시 삭제됩니다. (iOS 시스템 캘린더 및 미리알림 계정에 저장된 항목은 각 계정 서비스 정책을 따릅니다.)</li>
-      </ul>
-
-      <h2>4. 위치 및 지도 검색</h2>
+      <h2>5. 위치 및 지도 검색</h2>
       <p>
         사용자가 일정의 장소를 검색하거나 지도를 열 때, 입력한 장소 텍스트가 지도 좌표 조회를 위해
         Apple 지도 서비스(MapKit / CoreLocation)로 전달될 수 있으며, 사용자가 직접 선택한 외부 지도 앱
         (카카오맵, 네이버 지도, 구글 지도, Apple 지도)으로 연결될 수 있습니다. 앱은 사용자의 실시간 GPS 위치를 수집하거나 추적하지 않습니다.
       </p>
 
-      <h2>5. 문의처</h2>
+      <h2>6. 문의처</h2>
       <div class="contact-box">
         개인정보처리방침 또는 앱 이용과 관련한 문의는 아래 이메일로 연락해 주세요.<br />
         <!-- 배포 전 실제 이메일 주소로 변경하세요 -->
@@ -69,16 +94,38 @@
 
       <hr />
 
-      <h2>Privacy Policy (English Summary)</h2>
-      <p>
-        <strong>Nalo: Calendar</strong> does not collect, store, or share personal data on developer servers and contains no
-        advertising or tracking SDKs. Calendar, Reminders, and Notification permissions are used strictly on-device via
-        Apple frameworks (EventKit, UserNotifications, WidgetKit). Location text entered by the user is resolved only via
-        Apple MapKit / CoreLocation to show a map preview or open the user's chosen map app.
-      </p>
-      <p>
-        Contact: <a href="mailto:yurichi83@gmail.com">yurichi83@gmail.com</a>
-      </p>
+      <section lang="en">
+        <h2>Privacy Policy (English Summary)</h2>
+        <p>
+          Nalo stores its calendar data on the device. The developer does not collect this data on developer servers or use advertising or tracking SDKs.
+          With your permission, EventKit reads and updates calendars and reminders in your connected accounts. Notifications are local.
+          Place searches may send the location you enter to Apple Maps or the map app you choose.
+        </p>
+        <p>
+          When you choose a cloud destination, its provider receives a readable JSON backup of Nalo’s local events, reminders, lists, settings and recent changes.
+          It may include notes, dates, locations, coordinates and completion status. The change history may also contain previous and updated values,
+          account or list names and record identifiers for items you changed in a connected system account. A restore merges local Nalo data and history
+          and applies settings. It does not bulk-write records or replay deletions in your calendar accounts.
+        </p>
+        <p>
+          Optional iCloud Drive backup saves to the folder you choose. If you connect Google Drive, Nalo uses your Google account ID and email to identify
+          the account and requests the per-file <code>drive.file</code> permission. It stores backups in the visible “Nalo 백업” folder in My Drive.
+          Google receives the backup, device name, an installation identifier, item counts and integrity checksums.
+          Both services can back up changes once a day while you use Nalo. Each keeps the latest three confirmed backups created by that installation
+          under its automatic backup policy. On Drive, older Nalo-created backups go to Trash.
+        </p>
+        <p>
+          Turn off automatic backup or disconnect Google from this device in Nalo’s backup settings.
+          You can revoke access in your Google Account connections. Cloud copies remain until removed through the provider.
+          To delete a backup permanently, also remove it from Recently Deleted in iCloud Drive or Trash in Google Drive.
+          Availability and retention depend on the provider’s policies and your settings.
+        </p>
+        <p>
+          Nalo uses Google API data to provide the account connection, backup and restore features you request. Nalo uses and transfers that data in accordance
+          with the Limited Use requirements of the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>.
+        </p>
+        <p>Contact the developer at <a href="mailto:yurichi83@gmail.com">yurichi83@gmail.com</a>.</p>
+      </section>
     </main>
 
     <footer>
