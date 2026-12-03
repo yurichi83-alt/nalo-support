@@ -26,7 +26,7 @@
     <main class="card">
       <span class="pill">Privacy Policy</span>
       <h1>Nalo 개인정보처리방침</h1>
-      <p class="meta">최종 수정일: 2026년 12월 3일</p>
+      <p class="meta">최종 수정일: 2026년 12월 4일</p>
 
       <p>
         Nalo는 회원가입 없이 사용할 수 있습니다. 일정·미리알림과 설정은 기본적으로 기기에 저장합니다.
@@ -52,6 +52,8 @@
         백업 파일에는 Nalo에 저장한 일정·미리알림과 목록, 설정, 최근 변경 기록이 들어갑니다.
         항목에 입력한 제목·메모, 날짜와 시간, 장소·좌표, 반복 규칙, 알림 및 완료 상태가 포함될 수 있습니다.
         최근 변경에는 Nalo로 수정하거나 삭제한 시스템 계정 항목의 변경 전후 내용, 목록·계정 이름과 항목 식별자도 남을 수 있습니다.
+        시스템 캘린더 일정에 Nalo의 음력 반복을 지정하면 백업에 원본 일정의 제공업체 식별자(확인 가능한 경우), 계정·캘린더 이름, 일정 제목, 시작 날짜와 시간, 종일 여부 및 음력 반복 규칙이 포함될 수 있습니다.
+        새 기기에서 복원할 때 이 정보로 동기화된 원본 일정을 찾습니다. 한 일정을 확실하게 식별할 수 있을 때만 반복 규칙을 다시 연결합니다.
         복원은 Nalo의 로컬 항목과 기록을 병합하고 설정을 적용합니다. 연결한 계정 전체를 다시 쓰거나 과거의 삭제를 재실행하지 않습니다.
       </p>
       <ul>
@@ -104,7 +106,11 @@
         <p>
           When you choose a cloud destination, its provider receives a readable JSON backup of Nalo’s local events, reminders, lists, settings and recent changes.
           It may include notes, dates, locations, coordinates and completion status. The change history may also contain previous and updated values,
-          account or list names and record identifiers for items you changed in a connected system account. A restore merges local Nalo data and history
+          account or list names and record identifiers for items you changed in a connected system account.
+          If you set a lunar repeat rule in Nalo for a system calendar event, the backup may include the provider’s event identifier (when available),
+          account and calendar names, the event title, start date and time, all-day status, and the lunar repeat rule.
+          When restoring on another device, Nalo uses these details to reconnect the rule only if it can identify a single matching synced event.
+          A restore merges local Nalo data and history
           and applies settings. It does not bulk-write records or replay deletions in your calendar accounts.
         </p>
         <p>
