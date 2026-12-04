@@ -82,7 +82,7 @@
 
       <h2>5. 위치 및 지도 검색</h2>
       <p>
-        사용자가 일정의 장소를 검색하거나 지도를 열 때, 입력한 장소 텍스트가 지도 좌표 조회를 위해
+        장소를 검색하거나 지도를 열 때, 또는 장소명이 있는 일정을 저장하거나 상세 화면에 지도 미리보기를 준비할 때, 입력한 장소 텍스트가 지도 좌표 조회를 위해
         Apple 지도 서비스(MapKit / CoreLocation)로 전달될 수 있으며, 사용자가 직접 선택한 외부 지도 앱
         (카카오맵, 네이버 지도, 구글 지도, Apple 지도)으로 연결될 수 있습니다. 앱은 사용자의 실시간 GPS 위치를 수집하거나 추적하지 않습니다.
       </p>
@@ -101,7 +101,7 @@
         <p>
           Nalo stores its calendar data on the device. The developer does not collect this data on developer servers or use advertising or tracking SDKs.
           With your permission, EventKit reads and updates calendars and reminders in your connected accounts. Notifications are local.
-          Place searches may send the location you enter to Apple Maps or the map app you choose.
+          Searching for a place, saving an event with a place name, or preparing its map preview may send that place name to Apple Maps to look up coordinates. Opening an external map may also send the place to the map app you choose.
         </p>
         <p>
           When you choose a cloud destination, its provider receives a readable JSON backup of Nalo’s local events, reminders, lists, settings and recent changes.
