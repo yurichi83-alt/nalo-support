@@ -1,69 +1,84 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nalo: Calendar — 깔끔한 한국형 iOS 캘린더</title>
-  <meta name="description" content="월간·주간·연간 캘린더, 미리알림 양방향 동기화, 음력·24절기·공휴일, 홈·잠금 화면 위젯을 하나로 담은 iOS 캘린더 Nalo" />
-  <link rel="stylesheet" href="./style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>일정과 미리알림을 한눈에 · Nalo: Calendar</title>
+  <meta name="description" content="iPhone과 iPad에서 일정과 미리알림을 한 화면으로 관리하세요. Nalo 계정 없이 시작하고, 필요할 때 기존 캘린더를 연결할 수 있습니다.">
+  <link rel="canonical" href="https://yurichi83-alt.github.io/nalo-support/">
+  <link rel="alternate" hreflang="ko" href="./index.html?lang=ko">
+  <link rel="alternate" hreflang="en" href="./en/index.html">
+  <link rel="alternate" hreflang="ja" href="./ja/index.html">
+  <link rel="alternate" hreflang="x-default" href="./index.html">
+  <script src="./language.js"></script>
+  <link rel="stylesheet" href="./style.css">
 </head>
-<body>
+<body id="top">
+  <a class="skip" href="#main">본문 바로가기</a>
   <div class="wrap">
     <header>
-      <a class="brand" href="./index.html">
-        <span class="badge-icon">N</span>
-        <span>
-          <span class="brand-title">Nalo: Calendar</span>
-          <span class="brand-sub">iOS 캘린더 · 미리알림 · 위젯</span>
-        </span>
-      </a>
-      <nav>
-        <a class="active" href="./index.html">소개</a>
-        <a href="./support.html">고객 지원</a>
-        <a href="./privacy.html">개인정보처리방침</a>
+      <a class="brand" href="./index.html?lang=ko"><span class="mark" aria-hidden="true"></span><span>Nalo<span class="suffix">: Calendar</span></span></a>
+      <nav class="pages" aria-label="주요 메뉴">
+          <a href="./index.html?lang=ko" aria-current="page">소개</a>
+          <a href="./support.html?lang=ko">고객 지원</a>
+          <a href="./privacy.html?lang=ko">개인정보처리방침</a>
+      </nav>
+      <nav class="languages" aria-label="언어 선택">
+          <a href="./index.html?lang=ko" lang="ko" hreflang="ko" aria-current="page">한국어</a>
+          <a href="./en/index.html" lang="en" hreflang="en">English</a>
+          <a href="./ja/index.html" lang="ja" hreflang="ja">日本語</a>
       </nav>
     </header>
-
-    <main class="card">
-      <span class="pill">iPhone · iOS 18+</span>
-      <h1>하루의 일정을 가볍고 선명하게</h1>
-      <p class="meta">회원가입 없이 기기 내에서 안전하게 동작하는 올인원 한국형 캘린더</p>
-      <p>
-        <strong>Nalo</strong>는 iCloud, Google, Outlook 등 아이폰에 연결된 기존 캘린더와 Apple 미리알림을
-        한눈에 보고 바로 편집할 수 있는 iOS 캘린더 앱입니다. 대한민국 공휴일·음력·24절기·D-Day부터
-        자연어 일정 입력과 홈·잠금 화면 위젯 5종까지 깔끔하게 담았습니다.
-      </p>
-
-      <div class="grid">
-        <div class="feature">
-          <strong>월간 · 주간 · 연간 뷰</strong>
-          <p>7일 주간 타임라인, 월간 달력, 연간 멀티 달력을 부드럽게 전환합니다.</p>
+    <main id="main">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">iPhone &amp; iPad <span>·</span> iOS 18+</p>
+          <h1>일정과 미리알림을 <br>한눈에</h1>
+          <p class="lead">iPhone과 iPad에서 일정과 미리알림을 한 화면으로 관리하세요. Nalo 계정 없이 시작하고, 필요할 때 기존 캘린더를 연결할 수 있습니다.</p>
+          <div class="actions">
+            <a class="button" href="#features">주요 기능<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+            <a class="more" href="./support.html?lang=ko">고객 지원<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+          </div>
         </div>
-        <div class="feature">
-          <strong>캘린더 · 미리알림 동기화</strong>
-          <p>iOS 기본 캘린더와 미리알림을 양방향으로 연동하고 즉시 완료 체크합니다.</p>
+        <div class="preview" aria-hidden="true">
+          <div class="agenda">
+            <div class="month">12월 <span>2026</span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 5h3"/></svg></div>
+            <div class="week"><span>일<b>13</b></span><span>월<b>14</b></span><span>화<b>15</b></span><span>수<b>16</b></span><span>목<b>17</b></span><span>금<b>18</b></span><span>토<b>19</b></span></div>
+            <div class="appointment green"><small>오전 10시</small>아침 요가</div>
+            <div class="appointment red"><small>오후 3시</small>팀 회의</div>
+            <div class="todo"><span></span>도서관 책 반납</div>
+          </div>
         </div>
-        <div class="feature">
-          <strong>음력 · 공휴일 · 24절기</strong>
-          <p>법정 공휴일·대체공휴일, 음력 날짜 및 매년 음력 반복, D-Day 배지를 지원합니다.</p>
+      </section>
+      <section id="features">
+        <h2>Nalo 주요 기능</h2>
+        <div class="grid">
+          <article><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 5h3"/></svg><h3>월간, 주간, 연간 달력</h3>
+            <p>월간 달력에서 바쁜 날을 찾고, 주간 시간표에서 빈 시간을 확인하세요. 한 해를 보며 장기 계획을 세울 수도 있습니다.</p>
+          </article>
+          <article><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="6"/><path d="m7.5 12 3 3 6-6"/></svg><h3>이미 쓰고 있는 캘린더</h3>
+            <p>기기에 연결한 iCloud, Google, Outlook 일정을 보고 편집하세요. Apple 미리알림도 같은 화면에서 완료할 수 있습니다.</p>
+          </article>
+          <article><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5h16v3M12 5v14m-4 0h8"/></svg><h3>문장으로 일정 추가</h3>
+            <p>“내일 오후 3시 회의”처럼 한국어, 영어, 일본어로 입력하세요. 사진이나 PDF에서 읽어 온 날짜와 시간도 저장 전에 확인할 수 있습니다.</p>
+          </article>
+          <article><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/></svg><h3>위젯 7종</h3>
+            <p>오늘 일정부터 2주간의 계획과 월간 달력까지, 홈 화면에 필요한 정보를 골라 두세요. 잠금 화면용 위젯도 지원합니다.</p>
+          </article>
+          <article><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 13A9 9 0 0 1 11 3a9 9 0 1 0 9.8 10ZM18 3v5m-2.5-2.5h5"/></svg><h3>기념일과 한국 공휴일</h3>
+            <p>D-Day로 남은 날을 세고 음력 생일을 매년 반복하세요. 한국 공휴일과 대체공휴일, 24절기도 확인할 수 있습니다.</p>
+          </article>
+          <article><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18a5 5 0 0 1 .4-10 6 6 0 0 1 11.5 1.5 4.3 4.3 0 0 1 .1 8.5M12 21V11m-3.5 3.5L12 11l3.5 3.5"/></svg><h3>내가 선택하는 백업</h3>
+            <p>Nalo에 저장한 일정을 파일로 내보내거나 iCloud Drive 또는 Google Drive에 자동으로 백업하세요. 일정 파일(.ics)도 가져오고 내보낼 수 있습니다.</p>
+          </article>
         </div>
-        <div class="feature">
-          <strong>홈 · 잠금 화면 위젯 5종</strong>
-          <p>홈 화면 중형·소형과 잠금 화면 위젯에서 일정과 달력을 즉시 확인합니다.</p>
-        </div>
-        <div class="feature">
-          <strong>자연어 입력 · 지도 연동</strong>
-          <p>“내일 오후 3시 강남역”처럼 빠르게 입력하고 카카오맵·네이버 지도로 바로 열 수 있습니다.</p>
-        </div>
-        <div class="feature">
-          <strong>온디바이스 개인정보 보호</strong>
-          <p>별도 로그인이나 외부 서버 수집·광고·추적 없이 기기 내부에만 저장됩니다.</p>
-        </div>
-      </div>
+      </section>
     </main>
-
     <footer>
-      © 2026 Hyo Jin Noh · <a href="./privacy.html" style="color:inherit;">개인정보처리방침</a> · <a href="./support.html" style="color:inherit;">고객 지원</a>
+      <span>© 2026 Hyo Jin Noh</span>
+      <a href="./support.html?lang=ko">고객 지원</a>
+      <a href="./privacy.html?lang=ko">개인정보처리방침</a>
     </footer>
   </div>
 </body>

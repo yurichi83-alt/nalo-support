@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy Policy · Nalo: Calendar</title>
+  <meta name="description" content="Learn what Nalo processes on your device, what connected services receive and how to manage or delete your backups.">
+  <link rel="canonical" href="https://yurichi83-alt.github.io/nalo-support/en/privacy.html">
+  <link rel="alternate" hreflang="ko" href="../privacy.html?lang=ko">
+  <link rel="alternate" hreflang="en" href="../en/privacy.html">
+  <link rel="alternate" hreflang="ja" href="../ja/privacy.html">
+  <link rel="alternate" hreflang="x-default" href="../privacy.html">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./index.html"><span class="mark" aria-hidden="true"></span><span>Nalo<span class="suffix">: Calendar</span></span></a>
+      <nav class="pages" aria-label="Main">
+          <a href="./index.html">Overview</a>
+          <a href="./support.html">Support</a>
+          <a href="./privacy.html" aria-current="page">Privacy Policy</a>
+      </nav>
+      <nav class="languages" aria-label="Language">
+          <a href="../privacy.html?lang=ko" lang="ko" hreflang="ko">한국어</a>
+          <a href="../en/privacy.html" lang="en" hreflang="en" aria-current="page">English</a>
+          <a href="../ja/privacy.html" lang="ja" hreflang="ja">日本語</a>
+      </nav>
+    </header>
+    <main id="main">
+      <div class="policy-head">
+        <h1>Privacy Policy</h1>
+        <p>Last updated <time datetime="2026-12-16">December 16, 2026</time></p>
+      </div>
+      <div class="policy">
+        <nav class="contents" aria-labelledby="contents-title">
+          <h2 id="contents-title">On this page</h2>
+          <ol>
+            <li><a href="#permissions">Permissions and sync</a></li>
+            <li><a href="#input">Text, photos, PDFs and sharing</a></li>
+            <li><a href="#storage">Local storage and recent changes</a></li>
+            <li><a href="#maps">Places and maps</a></li>
+            <li><a href="#backup">Backup contents and restore</a></li>
+            <li><a href="#cloud">Files and cloud backups</a></li>
+            <li><a href="#delete">Disconnecting and deleting data</a></li>
+            <li><a href="#contact">Website and contact</a></li>
+          </ol>
+        </nav>
+        <div class="copy">
+          <p class="intro">You can keep events and reminders on your device without creating a Nalo account. When you connect an account or back up to the cloud, the service you choose also receives the relevant data. The developer does not collect or store your events, reminders, account information or backups on developer servers. The app contains no advertising or tracking SDKs.</p>
+          <section id="permissions">
+            <h2>1. Permissions and sync</h2>
+            <p><strong>Calendars and reminders.</strong> With your permission, Nalo uses Apple’s EventKit to read items in connected accounts and display them in the app and widgets. Nalo creates, edits, completes or deletes items at your request. Changes can sync to the original account, such as iCloud, Google or Outlook.</p>
+            <p><strong>Notifications.</strong> If you allow notifications, your device shows local alerts at the times you set for events and reminders. Your notification preview settings control what appears on the Lock Screen.</p>
+            <p>You can change access to Calendars, Reminders, Camera and Notifications in device settings at any time. Turning off a permission limits the related feature. Originals in connected accounts and existing backups remain in place.</p>
+          </section>
+          <section id="input">
+            <h2>2. Text, photos, PDFs and sharing</h2>
+            <p>Nalo looks for titles, dates, times and places in text you type or paste, camera captures, images you select with the system photo picker, pasted or dropped images and PDFs you choose. Natural language parsing, PDF text extraction, Vision text recognition (OCR) and optional language model processing on supported devices run on your device. Nalo does not send the source text or files to the developer or an external server for analysis.</p>
+            <p>When you share a photo, PDF, calendar file (.ics), text or web link from another app, Nalo temporarily stores it in a shared app group on your device for handoff. Nalo cleans up processed items. Pending items older than 24 hours expire at the next cleanup. Nalo does not keep the original image as an event attachment.</p>
+            <p>Once you review and save an item, its event details, notes and places follow the sync settings of the selected calendar and the map and backup practices described below.</p>
+          </section>
+          <section id="storage">
+            <h2>3. Local storage and recent changes</h2>
+            <p>Nalo stores local items, lists and settings on your device. The app uses shared storage to provide data to its widgets. Your language choice stays on the device and is shared with the widgets and share extension.</p>
+            <p>Nalo keeps recent changes in app storage for undo and recovery. A record may retain an earlier version after you delete an item. You can change the default 30 MB limit in settings. The oldest records are removed first when the limit is reached, so retention depends on how much you change.</p>
+          </section>
+          <section id="maps">
+            <h2>4. Places and maps</h2>
+            <p>When you search for a place, open a map, save an event with a place name or view its map preview, Nalo may send the place name you entered to Apple’s mapping services (MapKit and Core Location) to look up coordinates.</p>
+            <p>If you open Apple Maps, Google Maps, KakaoMap or Naver Map, the app you choose may receive the place name, address or coordinates. Nalo does not collect or track your live GPS location.</p>
+          </section>
+          <section id="backup">
+            <h2>5. Backup contents and restore</h2>
+            <p>Backups may contain local Nalo events and reminders, lists, settings, templates, saved searches and recent changes. Items may include titles, notes, dates, times, places, coordinates, repeat rules, alerts and completion status. The history may include before-and-after values, list and account names and item identifiers for records you edited or deleted in connected accounts through Nalo.</p>
+            <p>For a lunar repeat rule on a system calendar event, the backup may include the provider’s event ID when available, account and calendar names, title, start date and time, all-day status and the rule. On another device, Nalo reconnects the rule only when it can identify a single matching synced event.</p>
+            <p>A normal restore merges local data and history and applies settings. It does not overwrite an entire connected account or repeat past deletions.</p>
+          </section>
+          <section id="cloud">
+            <h2>6. Files and cloud backups</h2>
+            <p><strong>Files.</strong> Nalo saves a JSON backup where you choose. If you select a cloud location in Files, that provider receives the file. Anyone with access can read its contents. Check the destination and sharing settings.</p>
+            <p><strong>iCloud Drive.</strong> If you turn on automatic backups and select a folder, Nalo backs up to Apple’s iCloud Drive once on days when you use the app and there are changes. Nalo removes older automatic backups from that installation and folder after confirming upload of the latest three.</p>
+            <p><strong>Google Drive.</strong> If you sign in with Google for backups, Nalo requests per-file access (<code>drive.file</code>). Nalo uses the Google account ID and email address to identify and display the connected account. Google Sign-In manages credentials in the iOS Keychain. Nalo uses the Drive API to save, list, restore and clean up backups it creates.</p>
+            <p>Automatic backups to My Drive run once on days when you use Nalo and there are changes. The folder is named “Nalo Backups”, “Nalo 백업” or “Naloのバックアップ” according to the language in use when it was created. Google receives the backup, device name, a random installation ID, item counts and integrity checksums. After confirming upload, Nalo keeps the latest three backups from that installation and moves older ones to Drive Trash.</p>
+            <p>Nalo uses Google API data for the account connection, backup and restore features you request. Its use of this data and any transfer to other apps follow the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+          </section>
+          <section id="delete">
+            <h2>7. Disconnecting and deleting data</h2>
+            <p>You can delete individual items in Nalo. Deleting a synced event or reminder can also remove it from the original account. Deleting the app removes its local app data. Manage originals in external accounts and cloud backups separately with each service.</p>
+            <p>Turn off automatic backups in Nalo under <strong>Settings → Backup, Import &amp; Export</strong>. Disconnect This Device signs you out of Google in Nalo on this device. To revoke access at the account level, manage <a href="https://myaccount.google.com/connections">third-party connections in your Google Account</a>.</p>
+            <p>Stopping backups or disconnecting leaves existing files in place. Delete them in Files or the cloud service. For permanent deletion, also remove them from Recently Deleted in iCloud Drive or Trash in Google Drive. Retention and recovery depend on provider policies and your deletion and sharing settings.</p>
+          </section>
+          <section id="contact">
+            <h2>8. Website and contact</h2>
+            <p>This site is hosted by GitHub Pages. GitHub logs visitors’ IP addresses for security, as described in the <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages documentation</a>. This site uses only your browser language preferences and the page address to choose a language.</p>
+            <p>For privacy questions or to request deletion of a support email, contact Hyo Jin Noh at <a href="mailto:yurichi83@gmail.com">yurichi83@gmail.com</a>. When you email support, the recipient receives your email address, message and any attachments you choose to send. Please redact personal events and account details.</p>
+          </section>
+          <a class="more" href="#top">Back to top<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <span>© 2026 Hyo Jin Noh</span>
+      <a href="./support.html">Support</a>
+      <a href="./privacy.html">Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>
