@@ -4,13 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>サポート · Nalo: Calendar</title>
-  <meta name="description" content="カレンダーの連携、通知、ウィジェット、言語設定、バックアップについてのよくある質問とお問い合わせ先をご案内します。">
+  <title>Nalo サポート · Nalo: Calendar</title>
+  <meta name="description" content="予定やリマインダーの同期、言語と祝日の設定、ウィジェット、通知、バックアップと復元についてご案内します。">
   <link rel="canonical" href="https://yurichi83-alt.github.io/nalo-support/ja/support.html">
   <link rel="alternate" hreflang="ko" href="../support.html?lang=ko">
   <link rel="alternate" hreflang="en" href="../en/support.html">
   <link rel="alternate" hreflang="ja" href="../ja/support.html">
+  <link rel="alternate" hreflang="es" href="../es/support.html">
+  <link rel="alternate" hreflang="de" href="../de/support.html">
+  <link rel="alternate" hreflang="fr" href="../fr/support.html">
   <link rel="alternate" hreflang="x-default" href="../support.html">
+  <script defer src="../language.js"></script>
   <link rel="stylesheet" href="../style.css">
 </head>
 <body id="top">
@@ -27,45 +31,81 @@
           <a href="../support.html?lang=ko" lang="ko" hreflang="ko">한국어</a>
           <a href="../en/support.html" lang="en" hreflang="en">English</a>
           <a href="../ja/support.html" lang="ja" hreflang="ja" aria-current="page">日本語</a>
+          <a href="../es/support.html" lang="es" hreflang="es">Español</a>
+          <a href="../de/support.html" lang="de" hreflang="de">Deutsch</a>
+          <a href="../fr/support.html" lang="fr" hreflang="fr">Français</a>
       </nav>
     </header>
     <main id="main">
       <div class="help">
         <section class="contact">
-          <h1>Naloサポート</h1>
-          <p>ご質問、不具合の報告、機能のご要望はメールでお寄せください。</p>
+          <h1>Nalo サポート</h1>
+          <p>お困りのことや不具合、ご要望はメールでお知らせください。</p>
           <a class="email" href="mailto:yurichi83@gmail.com"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>yurichi83@gmail.com</a>
-          <p class="hint">デバイスの機種、OSとNaloのバージョン、問題が発生するまでの操作をお知らせください。画像を添付する場合は、名前や予定、アカウント情報を隠してください。</p>
+          <p class="hint">デバイスのモデル、OSとNaloのバージョン、問題が起きるまでの操作をお知らせください。画像では氏名、予定、アカウント情報を隠し、パスワードは送らないでください。</p>
         </section>
         <section class="faq">
           <h2>よくある質問</h2>
-          <details>
+          <details id="sync">
             <summary>これまでの予定やリマインダーが表示されません。</summary>
-            <p>デバイスの「設定」→「アプリ」→「Nalo」でカレンダーとリマインダーのアクセス権を確認してください。Naloの「設定」→「アカウントと地図」で同期をオンにし、カレンダーのフィルタで表示したいカレンダーとリストを選んでください。</p>
+            <p>デバイスの「設定 → アプリ → Nalo」でカレンダーとリマインダーへのアクセスを許可します。Naloの「<strong>設定 → 同期 → カレンダーとリマインダー</strong>」で必要な同期をオンにし、カレンダーのフィルタで表示するカレンダーとリストを選んでください。</p>
+            <p>リマインダーだけが表示されない場合は、「<strong>設定 → リマインダー → カレンダーに表示</strong>」の「リマインダーを表示」もご確認ください。</p>
           </details>
-          <details>
-            <summary>表示言語を変更するには？</summary>
-            <p>日本語、韓国語、英語に対応したバージョンでは、Naloの「設定」→「言語」から選べます。「システム設定に従う」では、デバイスの優先言語のうち最初に対応する言語を使います。該当しない場合は英語になります。入力済みのタイトルは変わりません。</p>
+          <details id="language">
+            <summary>アプリの言語を変えるには？</summary>
+            <p>「<strong>設定 → 言語</strong>」で選びます。バージョン1.2.4から韓国語、英語、日本語、スペイン語、ドイツ語、フランス語に対応します。「システム設定に従う」ではデバイスの優先言語のうち最初に対応する言語を使い、該当しなければ英語で表示します。</p>
+            <p>入力したタイトルや祝日の国は変わりません。このサイトの言語はページ上部で個別に切り替えられます。</p>
           </details>
-          <details>
+          <details id="region">
+            <summary>日本語のまま別の国の祝日を表示できますか？</summary>
+            <p>バージョン1.2.4から「<strong>設定 → カレンダー → 祝日・旧暦・二十四節気 → 祝日の表示</strong>」で国を選べます。新規インストール時の初期設定は「自動」です。デバイスの地域設定に従い、対応していない地域では照会中のカレンダーだけを使います。</p>
+          </details>
+          <details id="countries">
+            <summary>どの国の祝日に対応していますか？</summary>
+            <p>バージョン1.2.4から、次の16か国の祝日をデバイス上で計算します。</p>
+            <p>韓国、日本、アメリカ、イギリス、カナダ、シンガポール、オーストラリア、ニュージーランド、スペイン、メキシコ、フランス、ドイツ、オーストリア、スイス、ベルギー、ルクセンブルク。</p>
+            <p>イギリスを選ぶと「イギリスの地域」で「全国共通」、「イングランド・ウェールズ」、「スコットランド」、「北アイルランド」から選べます。国ごとに全国共通または連邦の祝日などを対象としています。地域や勤務先独自の休日は含まれないことがあります。新たに発表された臨時の祝日にはアプリの更新が必要な場合があります。</p>
+          </details>
+          <details id="updates">
+            <summary>アップデート後に祝日が表示されるようになったのはなぜですか？</summary>
+            <p>デバイスの地域が韓国以外の対応15か国で、以前の設定が「照会中のカレンダーのみ」だった場合、同期で祝日カレンダーの照会がないことを確認してから一度だけ「自動」に切り替えます。以前ご自身でその設定にした場合も対象です。</p>
+            <p>非表示のものや別の国のものを含め、照会中の祝日カレンダーがあれば元の設定を維持します。アクセスが未許可、同期がオフ、一覧が空の場合は確認を保留します。1.2.4で直接選んだ設定やバックアップから復元した設定を優先します。</p>
+          </details>
+          <details id="duplicates">
+            <summary>同じ日に祝日が二つあったり、名前が表示されなかったりします。</summary>
+            <p>表示中の読み取り専用の祝日カレンダーと内蔵の祝日で、国、日付、祝日が同じなら一つにまとめます。異なる祝日が同じ日に重なれば両方を表示します。個人の予定やリマインダーはそのままです。</p>
+            <p>「照会中のカレンダーのみ」では内蔵の祝日を使いません。「祝日名を表示」をオフにすると日付の強調だけが残り、「表示しない」では名前と強調の両方が消えます。照会元のデータは削除されません。</p>
+          </details>
+          <details id="input">
             <summary>写真や文章から予定を追加するには？</summary>
-            <p>新しい予定のタイトルに文章を入力するか、貼り付けてください。写真やPDFを選ぶ方法や、ほかのアプリからNaloに共有する方法もあります。共有後はNaloを開き、タイトルと日付、特に年と終了日を確認してから保存してください。</p>
+            <p>新規予定のタイトル欄に文章を入力するか貼り付けます。「写真・PDF」を選ぶか、ほかのアプリからNaloに共有することもできます。共有後はNaloを開き、タイトル、年、時刻、終了日を確認して保存してください。</p>
           </details>
-          <details>
-            <summary>ウィジェットの予定が更新されません。</summary>
-            <p>Naloを開いて最新の予定が表示されるか、ウィジェットで選んだカレンダーやリストが正しいかを確認してください。保存後にNaloが更新を要求しますが、実際の更新時刻はシステムが決めるため、反映までに時間がかかる場合があります。</p>
+          <details id="widgets">
+            <summary>ウィジェットに古い予定が表示されます。</summary>
+            <p>Naloに最新の予定が表示されているか、ウィジェットの編集で正しいカレンダーとリストが選ばれているかをご確認ください。保存時にNaloが更新を要求し、実際の表示時刻はシステムが決めるため、少し時間がかかる場合があります。</p>
           </details>
-          <details>
+          <details id="notifications">
             <summary>通知が届きません。</summary>
-            <p>デバイスの「設定」→「通知」→「Nalo」で通知の許可、サウンド、バナーを確認してください。集中モードも確認し、Naloの「設定」→「通知」で「テスト通知を送信」をタップしてください。</p>
+            <p>デバイスの「設定 → 通知 → Nalo」で通知の許可、サウンド、バナーを確認し、集中モードも見直してください。Naloの「<strong>設定 → 通知 → 通知の許可とテスト</strong>」で「テスト通知を送信」をタップして確認できます。</p>
           </details>
-          <details>
-            <summary>旧暦の誕生日を毎年繰り返すには？</summary>
-            <p>予定の追加時に「旧暦」をオンにして、繰り返しを毎年に設定してください。韓国の旧暦を基に、毎年対応する西暦の日付に表示します。</p>
+          <details id="lunar">
+            <summary>旧暦の誕生日を毎年繰り返せますか？</summary>
+            <p>新しい予定で「旧暦」を選び、「毎年、旧暦の同じ日に繰り返す」をオンにします。韓国の旧暦に基づき、毎年対応する新暦の日付に表示します。</p>
           </details>
-          <details>
-            <summary>自動バックアップをオフにするとファイルも消えますか？</summary>
-            <p>保存済みのファイルは残ります。Naloの「設定」→「バックアップ・読み込みと書き出し」で自動バックアップをオフにし、必要に応じて「ファイル」アプリやGoogle ドライブで削除してください。Google アカウントの接続を解除してもファイルは残ります。</p>
+          <details id="backups">
+            <summary>自動バックアップはいつ実行されますか？</summary>
+            <p>「<strong>設定 → バックアップとファイル</strong>」でiCloud Driveの自動バックアップをオンにし、フォルダを選びます。Google Driveに初めて接続すると、既存のバックアップがなければ自動バックアップがオンになります。あれば復元するか、このデバイスのデータで開始できます。</p>
+            <p>変更があった日にNaloを使うと1日1回バックアップします。アップロードを確認後、同じインストールで作成した最新3件を残します。iCloud Driveでは選んだフォルダ内の自動バックアップが対象です。</p>
+          </details>
+          <details id="restore">
+            <summary>機種変更後にデータを復元するには？</summary>
+            <p>「<strong>設定 → バックアップとファイル</strong>」で「バックアップから復元」をタップし、JSONファイルを選びます。Google Driveを使っていた場合は同じアカウントに接続し、「以前のバックアップを探して復元」または「ドライブのバックアップ一覧」から選びます。</p>
+            <p>通常の復元ではローカルデータと変更履歴を統合し、保存した設定を適用します。連携先の元の予定は各アカウントと再度同期してください。</p>
+          </details>
+          <details id="delete">
+            <summary>自動バックアップをオフにしたり連携を解除したりするとファイルも消えますか？</summary>
+            <p>作成済みのファイルは残ります。自動バックアップは「<strong>設定 → バックアップとファイル</strong>」でオフにできます。Google Driveの「このデバイスの接続を解除」は、このデバイスでのログアウトです。</p>
+            <p>作成済みのファイルは「ファイル」アプリかクラウドから削除してください。Googleのアクセス権の取り消しとゴミ箱の整理は「<a href="./privacy.html#delete">連携の解除とデータの削除</a>」をご覧ください。</p>
           </details>
         </section>
       </div>

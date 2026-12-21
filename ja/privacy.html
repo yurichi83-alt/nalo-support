@@ -5,12 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <title>プライバシーポリシー · Nalo: Calendar</title>
-  <meta name="description" content="Naloがデバイス上で処理するデータ、連携先に送信される情報、バックアップの管理と削除について説明します。">
+  <meta name="description" content="Naloがデバイスに保存する情報、連携先に送信するデータ、バックアップの管理方法、個人情報に関する権利とお問い合わせ先をご案内します。">
   <link rel="canonical" href="https://yurichi83-alt.github.io/nalo-support/ja/privacy.html">
   <link rel="alternate" hreflang="ko" href="../privacy.html?lang=ko">
   <link rel="alternate" hreflang="en" href="../en/privacy.html">
   <link rel="alternate" hreflang="ja" href="../ja/privacy.html">
+  <link rel="alternate" hreflang="es" href="../es/privacy.html">
+  <link rel="alternate" hreflang="de" href="../de/privacy.html">
+  <link rel="alternate" hreflang="fr" href="../fr/privacy.html">
   <link rel="alternate" hreflang="x-default" href="../privacy.html">
+  <script defer src="../language.js"></script>
   <link rel="stylesheet" href="../style.css">
 </head>
 <body id="top">
@@ -27,12 +31,15 @@
           <a href="../privacy.html?lang=ko" lang="ko" hreflang="ko">한국어</a>
           <a href="../en/privacy.html" lang="en" hreflang="en">English</a>
           <a href="../ja/privacy.html" lang="ja" hreflang="ja" aria-current="page">日本語</a>
+          <a href="../es/privacy.html" lang="es" hreflang="es">Español</a>
+          <a href="../de/privacy.html" lang="de" hreflang="de">Deutsch</a>
+          <a href="../fr/privacy.html" lang="fr" hreflang="fr">Français</a>
       </nav>
     </header>
     <main id="main">
       <div class="policy-head">
         <h1>プライバシーポリシー</h1>
-        <p>最終更新日 <time datetime="2026-12-16">2026年12月16日</time></p>
+        <p>最終更新日 <time datetime="2026-12-21">2026年12月21日</time></p>
       </div>
       <div class="policy">
         <nav class="contents" aria-labelledby="contents-title">
@@ -43,13 +50,15 @@
             <li><a href="#storage">デバイス内の保存と変更履歴</a></li>
             <li><a href="#maps">場所と地図検索</a></li>
             <li><a href="#backup">バックアップの内容と復元</a></li>
-            <li><a href="#cloud">ファイルとクラウド保存</a></li>
-            <li><a href="#delete">接続の解除とデータの削除</a></li>
-            <li><a href="#contact">ウェブサイトとお問い合わせ</a></li>
+            <li><a href="#cloud">ファイルとクラウドへのバックアップ</a></li>
+            <li><a href="#google">Googleログインとデータの利用</a></li>
+            <li><a href="#delete">連携の解除とデータの削除</a></li>
+            <li><a href="#transfers">外部サービスと国外での処理</a></li>
+            <li><a href="#contact">ウェブサイト、お問い合わせと権利</a></li>
           </ol>
         </nav>
         <div class="copy">
-          <p class="intro">Naloのアカウントを作成せずに、予定とリマインダーをデバイスに保存できます。アカウントを連携したりクラウドにバックアップしたりすると、選択したサービスにも関連データが送信されます。開発者が予定、リマインダー、アカウント情報、バックアップを開発者のサーバーで収集、保管することはありません。広告用・追跡用のSDKは使用していません。</p>
+          <p class="intro">Naloのアカウントを作成せずに、予定やリマインダーをデバイスに保存できます。アカウントの同期、地図、クラウドバックアップを使うと、選択したサービスに必要な情報が送信されます。開発者が予定、リマインダー、アカウント情報、バックアップを開発者のサーバーで収集・保管することはありません。広告やトラッキング用SDKも使用していません。</p>
           <section id="permissions">
             <h2>1. アクセス権と同期</h2>
             <p><strong>カレンダーとリマインダー。</strong>許可を得たうえで、AppleのEventKitを通じて連携先の項目を読み込み、アプリとウィジェットに表示します。ユーザーの操作に応じて項目の作成、編集、完了、削除を行います。変更はiCloud、Google、Outlookなどの元のアカウントに同期される場合があります。</p>
@@ -66,6 +75,7 @@
             <h2>3. デバイス内の保存と変更履歴</h2>
             <p>Naloのローカル項目、リスト、設定はデバイスに保存します。ウィジェットに表示するデータは共有領域を通じて渡します。表示言語の選択はデバイスに保存し、ウィジェットと共有機能でも使用します。</p>
             <p>操作の取り消しや復元のため、変更履歴をアプリ専用領域に保存します。項目を削除しても、以前の内容が履歴に残る場合があります。容量の上限は初期設定で30 MBです。設定で変更できます。上限に達すると古い履歴から整理するため、保存期間は変更量によって異なります。</p>
+            <p>ローカルの項目は、個別に削除するかアプリのデータを消去するまでデバイスに残ります。バージョン1.2.4以降、祝日の自動表示にはデバイスの地域設定を使います。祝日カレンダーの購読状況と重複はデバイス上で確認します。</p>
           </section>
           <section id="maps">
             <h2>4. 場所と地図検索</h2>
@@ -77,27 +87,42 @@
             <p>バックアップにはNalo内の予定とリマインダー、リスト、設定、テンプレート、保存した検索、変更履歴が含まれる場合があります。項目にはタイトル、メモ、日時、場所と座標、繰り返しルール、通知、完了状態が含まれます。履歴にはNaloで編集・削除した連携先の項目の変更前後の内容、リスト名、アカウント名、項目識別子が残る場合があります。</p>
             <p>システムカレンダーの予定に旧暦の繰り返しを設定した場合、提供元の予定識別子（取得できる場合）、アカウント名、カレンダー名、タイトル、開始日時、終日設定、繰り返しルールをバックアップすることがあります。別のデバイスで復元するときは、同期された元の予定を一つに特定できた場合にのみルールを再設定します。</p>
             <p>通常の復元ではローカルデータと履歴を統合して設定を適用します。連携先のアカウント全体を上書きしたり、以前の削除操作を再実行したりすることはありません。</p>
+            <p>保存データが破損した際に緊急復旧を選ぶと、破損したファイルを別に保管し、選んだバックアップからローカルデータを復旧します。バックアップ後の変更が反映されない場合があります。</p>
           </section>
           <section id="cloud">
-            <h2>6. ファイルとクラウド保存</h2>
-            <p><strong>ファイル。</strong>選択した場所にJSON形式で保存します。「ファイル」アプリでクラウド上の場所を選ぶと、提供元がファイルを受け取ります。アクセス権がある人は内容を読めるため、保存先と共有設定をご確認ください。</p>
-            <p><strong>iCloud Drive。</strong>自動バックアップをオンにしてフォルダを指定すると、変更がある日にNaloを使用したとき、1日1回AppleのiCloud Driveに保存します。同じインストール環境からそのフォルダに作成した直近3件のアップロードを確認後、それより古い自動バックアップを整理します。</p>
-            <p><strong>Google ドライブ。</strong>バックアップ用にGoogleにログインすると、ファイル単位のアクセス権（<code>drive.file</code>）を求めます。Googleから受け取ったアカウント識別子とメールアドレスで連携先を識別、表示します。Google ログインの認証情報はiOSのキーチェーンで管理されます。NaloはDrive APIで自ら作成したバックアップの保存、一覧表示、復元、整理を行います。</p>
-            <p>自動バックアップを有効にすると、変更がある日にNaloを使用したとき、1日1回マイドライブに保存します。フォルダ名は作成時の言語により「Naloのバックアップ」「Nalo Backups」「Nalo 백업」のいずれかです。Googleにはファイル、デバイス名、インストールごとのランダムな識別子、項目数、整合性確認用のチェックサムなどを送信します。アップロード確認後、同じインストール環境で作成した直近3件を残し、それより古いバックアップをドライブのゴミ箱に移動します。</p>
-            <p>Google APIから取得した情報は、ご希望のアカウント連携、バックアップ、復元に使用します。情報の利用と他のアプリへの転送は、限定使用（Limited Use）の要件を含む<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API サービスのユーザーデータポリシー</a>に従います。</p>
+            <h2>6. ファイルとクラウドへのバックアップ</h2>
+            <p><strong>ファイル</strong>　選んだ場所にJSON形式でバックアップを保存します。「ファイル」アプリでクラウドを選ぶと、その事業者にファイルが送信されます。アクセス権のある人は内容を読めるため、保存先と共有設定をご確認ください。</p>
+            <p><strong>iCloud Drive</strong>　自動バックアップをオンにしてフォルダを選ぶと、変更があった日にNaloを使ったとき、AppleのiCloud Driveに1日1回バックアップします。今回のインストールでそのフォルダに作成した最新3件の自動バックアップのアップロードを確認後、同じインストールで作成した古い自動バックアップを削除します。</p>
+            <p><strong>Google Drive</strong>　バックアップ用にGoogleにログインすると、ファイル単位のアクセス権（<code>drive.file</code>）を求めます。Googleから受け取るアカウントIDとメールアドレスで連携先を識別・表示します。認証情報はiOSのキーチェーンで管理します。NaloはDrive APIを使い、アプリが作成したバックアップの保存、一覧表示、復元、整理を行います。</p>
+            <p>初回の連携時に一覧を確認し、バックアップがなければ自動バックアップがオンになります。既存のバックアップがある場合は、復元するか、このデバイスのデータで始めるかを選べます。どちらも設定を完了すると自動バックアップがオンになり、あとからオフにできます。</p>
+            <p>オンの場合、変更があった日にNaloを使うと、マイドライブに1日1回保存します。フォルダ名は作成時のアプリの言語で決まります。Googleにはバックアップファイル、デバイス名、インストールごとに生成するランダムな識別子、項目数、整合性を確認する値などを送信します。アップロード確認後、同じインストールで作成した最新3件を残し、それより古いものをDriveのゴミ箱に移動します。</p>
+          </section>
+          <section id="google">
+            <h2>7. Googleログインとデータの利用</h2>
+            <p><a href="https://developers.google.com/identity/sign-in/ios/app-privacy">GoogleログインSDK</a>は、認証と不正利用防止のためにユーザーIDやIPアドレスを処理する場合があります。GoogleはIPアドレスからおおよその地域を推定することがあります。</p>
+            <p>SDKの申告には、アプリの機能に使う氏名、メールアドレス、電話番号、おおよその位置情報と、分析に使うデバイスID、その他の使用状況データが含まれます。ユーザーIDとその他のデータは両方の目的に使われる場合があります。これらは利用者に関連付けられる可能性がある項目で、実際に収集される情報はログインの状況によって異なります。</p>
+            <p>App Storeには、アプリの機能に使うデバイスIDとその他のユーザーコンテンツも申告しています。例えば、Driveのバックアップにはインストールごとの識別子や作成した項目が含まれることがあります。</p>
+            <p>Google APIから受け取った情報は、ご希望のアカウント連携、バックアップ、復元に使います。この情報の利用と他のアプリへの転送は、限定使用（Limited Use）の要件を含む<a href="https://developers.google.com/terms/api-services-user-data-policy">Google APIサービスのユーザーデータポリシー</a>に従います。</p>
           </section>
           <section id="delete">
-            <h2>7. 接続の解除とデータの削除</h2>
-            <p>各項目はNaloで削除できます。同期した予定やリマインダーを削除すると、元のアカウントからも削除される場合があります。アプリを削除するとデバイス内のアプリデータは削除されます。外部アカウントの元データとクラウドのバックアップは各サービスで別途管理してください。</p>
-            <p>Naloの<strong>「設定」→「バックアップ・読み込みと書き出し」</strong>で自動バックアップを停止できます。Google ドライブの「このデバイスの接続を解除」で、このデバイスのNaloでのみGoogle アカウントからログアウトします。アカウントのアクセス権を取り消すには、<a href="https://myaccount.google.com/connections">Google アカウントのサードパーティとの接続</a>を管理してください。</p>
-            <p>バックアップの停止や接続の解除後も保存済みのファイルは残ります。「ファイル」アプリまたは各クラウドサービスで削除してください。完全に削除するには、iCloud Driveの「最近削除した項目」やGoogle ドライブの「ゴミ箱」からも削除してください。保存期間や復元の可否は提供元のポリシーと削除・共有設定によります。</p>
+            <h2>8. 連携の解除とデータの削除</h2>
+            <p>Naloで項目を個別に削除できます。連携中の予定やリマインダーを削除すると、連携先の元データも削除される場合があります。アプリを削除しても、連携先の元データやクラウドのバックアップは残ります。</p>
+            <p>自動バックアップはNaloの「<strong>設定 → バックアップとファイル</strong>」でオフにできます。Google Driveの「このデバイスの接続を解除」を選ぶと、このデバイスのNaloでGoogleからログアウトします。Googleアカウント側のアクセス権は<a href="https://myaccount.google.com/connections">サードパーティとの接続管理</a>から取り消せます。</p>
+            <p>自動バックアップをオフにしたり連携を解除したりしても、作成済みのファイルは残ります。「ファイル」アプリまたはクラウドで削除してください。完全に削除するには、iCloud Driveの「最近削除した項目」やGoogle Driveの「ゴミ箱」からも削除します。保管や復元の可否は各社の方針と削除・共有設定によって異なります。</p>
+          </section>
+          <section id="transfers">
+            <h2>9. 外部サービスと国外での処理</h2>
+            <p>ご利用のカレンダー、地図、ファイル、メールの各サービスと本サイトのホスティング事業者は、機能の提供と安全確保のためにデータを処理します。サービスやアカウント設定により、米国など居住国外で処理されることがあります。</p>
+            <p>保管や国外移転については、<a href="https://www.apple.com/legal/privacy/">Apple</a>、<a href="https://policies.google.com/privacy">Google</a>、<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>やご利用の各社のプライバシーポリシーをご覧ください。標準契約条項など適用される保護措置の例は<a href="https://policies.google.com/privacy/frameworks">Googleのデータ移転に関する説明</a>で確認できます。</p>
           </section>
           <section id="contact">
-            <h2>8. ウェブサイトとお問い合わせ</h2>
-            <p>このサイトはGitHub Pagesで公開しています。GitHubはセキュリティのため訪問者のIPアドレスを記録します。詳しくは<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pagesの説明</a>をご覧ください。言語の選択にはブラウザの優先言語とページのアドレスだけを使用します。</p>
-            <p>プライバシーに関するご質問やお問い合わせメールの削除依頼は、Hyo Jin Noh（<a href="mailto:yurichi83@gmail.com">yurichi83@gmail.com</a>）までお送りください。送信元のメールアドレス、本文、ご自身で添付したファイルが届きます。個人の予定やアカウント情報は伏せてください。</p>
+            <h2>10. ウェブサイト、お問い合わせと権利</h2>
+            <p>本サイトは<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a>で公開しています。GitHubはセキュリティのために訪問者のIPアドレスを記録します。言語の選択にはブラウザの言語設定とページのURLだけを使います。</p>
+            <p>App Storeでの販売者名はRho Hyo Jinです。個人情報に関するお問い合わせや、お問い合わせメールの削除依頼は担当のHyo Jin Noh（<a href="mailto:yurichi83@gmail.com">yurichi83@gmail.com</a>）までお送りください。送信元のメールアドレス、本文、添付ファイルはGmailで受信し、対応とその後のご連絡に必要な期間、または法令で定められた期間保管します。個人の予定やアカウント情報は伏せ、パスワードは送らないでください。</p>
+            <p>処理の根拠は、適用法や内容に応じて、ご依頼の機能やサポートの提供、任意機能への同意、安全確保のための正当な利益、法令上の義務です。法令に基づき、開示、訂正、削除、処理の制限、データの移行、異議の申し立て、同意の撤回を上記のメールで請求できます。管轄の個人情報保護機関に苦情を申し立てることもできます。</p>
+            <p>デバイス内だけにあるデータはご自身で管理できます。連携先のデータは各事業者にもお問い合わせいただけます。方針を変更した場合は、このページの内容と最終更新日を更新します。</p>
           </section>
-          <a class="more" href="#top">ページの先頭へ<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a>
+          <a class="more" href="#top">ページ上部へ<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a>
         </div>
       </div>
     </main>

@@ -4,13 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>Support · Nalo: Calendar</title>
-  <meta name="description" content="Get help with calendars, notifications, widgets, language settings and backups, or contact Nalo support.">
+  <title>Nalo support · Nalo: Calendar</title>
+  <meta name="description" content="Help with syncing calendars and reminders, choosing languages and holidays, widgets, notifications, backups and restores.">
   <link rel="canonical" href="https://yurichi83-alt.github.io/nalo-support/en/support.html">
   <link rel="alternate" hreflang="ko" href="../support.html?lang=ko">
   <link rel="alternate" hreflang="en" href="../en/support.html">
   <link rel="alternate" hreflang="ja" href="../ja/support.html">
+  <link rel="alternate" hreflang="es" href="../es/support.html">
+  <link rel="alternate" hreflang="de" href="../de/support.html">
+  <link rel="alternate" hreflang="fr" href="../fr/support.html">
   <link rel="alternate" hreflang="x-default" href="../support.html">
+  <script defer src="../language.js"></script>
   <link rel="stylesheet" href="../style.css">
 </head>
 <body id="top">
@@ -27,6 +31,9 @@
           <a href="../support.html?lang=ko" lang="ko" hreflang="ko">한국어</a>
           <a href="../en/support.html" lang="en" hreflang="en" aria-current="page">English</a>
           <a href="../ja/support.html" lang="ja" hreflang="ja">日本語</a>
+          <a href="../es/support.html" lang="es" hreflang="es">Español</a>
+          <a href="../de/support.html" lang="de" hreflang="de">Deutsch</a>
+          <a href="../fr/support.html" lang="fr" hreflang="fr">Français</a>
       </nav>
     </header>
     <main id="main">
@@ -35,37 +42,70 @@
           <h1>Nalo support</h1>
           <p>Need help, spotted a bug or have a suggestion? Get in touch by email.</p>
           <a class="email" href="mailto:yurichi83@gmail.com"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>yurichi83@gmail.com</a>
-          <p class="hint">Please include your device model, operating system, Nalo version and the steps that led to the issue. Hide names, events and account details in screenshots.</p>
+          <p class="hint">Include your device model, operating system, Nalo version and the steps that led to the issue. Hide names, events and account details in screenshots. Never send passwords.</p>
         </section>
         <section class="faq">
           <h2>Frequently asked questions</h2>
-          <details>
-            <summary>Why can’t I see my existing events or reminders?</summary>
-            <p>Open Settings → Apps → Nalo on your device and check access to Calendars and Reminders. In Nalo, enable sync in Settings → Accounts &amp; Maps. Then check that the calendars and lists you want are visible in the calendar filter.</p>
+          <details id="sync">
+            <summary>Why are my events or reminders missing?</summary>
+            <p>In your device settings, open Apps → Nalo and allow access to calendars and reminders. In Nalo, open <strong>Settings → Sync → Calendars &amp; Reminders</strong>, enable the sync options you need and choose your calendars and lists in the calendar filter.</p>
+            <p>If only reminders are missing, check “Show Reminders” under <strong>Settings → Reminders → Show in Calendar</strong>.</p>
           </details>
-          <details>
-            <summary>How do I change the language?</summary>
-            <p>In versions that support English, Korean and Japanese, go to Settings → Language in Nalo. System Default uses the first supported language in your device preferences and falls back to English. Titles you entered stay as written.</p>
+          <details id="language">
+            <summary>How do I change the app language?</summary>
+            <p>Open <strong>Settings → Language</strong>. From version 1.2.4, choose Korean, English, Japanese, Spanish, German or French. “System Default” uses the first supported language in your list of preferred languages, or English if none match.</p>
+            <p>Your own titles and holiday country stay the same. You can change the language of this site separately at the top of the page.</p>
           </details>
-          <details>
-            <summary>How do I add an event from a photo or text?</summary>
-            <p>Type or paste a sentence into the title of a new event. You can also choose a photo or PDF, or share an item to Nalo from another app. Open Nalo after sharing, then check the title and dates, especially the year and end date, before saving.</p>
+          <details id="region">
+            <summary>Can I see holidays for a different country?</summary>
+            <p>From version 1.2.4, pick a country in <strong>Settings → Calendar → Holidays &amp; Lunar Calendar → Holidays</strong>. New installations use “Automatic” by default. It follows your device’s region. If the region is unsupported, Nalo uses only your subscribed calendars.</p>
           </details>
-          <details>
-            <summary>Why is my widget out of date?</summary>
-            <p>Open Nalo to check the latest events and review which calendars and lists the widget displays. Nalo requests a refresh after you save. Your device schedules the update, so it can take a little time.</p>
+          <details id="countries">
+            <summary>Which countries have built-in holidays?</summary>
+            <p>From version 1.2.4, Nalo calculates holidays for these 16 countries on your device.</p>
+            <p>South Korea, Japan, United States, United Kingdom, Canada, Singapore, Australia, New Zealand, Spain, Mexico, France, Germany, Austria, Switzerland, Belgium, Luxembourg.</p>
+            <p>For the United Kingdom, “UK region” offers “UK-wide only”, “England and Wales”, “Scotland” or “Northern Ireland”. Coverage varies by country and generally follows national or federal holidays. Regional or employer-specific days off may be missing. Newly announced holidays may require an app update.</p>
           </details>
-          <details>
-            <summary>Why am I missing notifications?</summary>
-            <p>On your device, go to Settings → Notifications → Nalo. Check Allow Notifications, sounds, banners and your Focus settings. In Nalo, open Settings → Notifications and tap Send Test Notification.</p>
+          <details id="updates">
+            <summary>Why did holidays turn on after I updated?</summary>
+            <p>If your device region is one of the 15 supported countries outside South Korea and your previous setting was “Subscribed calendars only”, Nalo switches once to “Automatic” after sync confirms you have no holiday subscription. This includes cases where you originally chose that setting yourself.</p>
+            <p>Any holiday subscription, even a hidden one or one from another country, keeps your old setting in place. Nalo waits if access is missing, sync is off or the calendar list is empty. Your choice in 1.2.4 or a setting restored from backup takes priority.</p>
           </details>
-          <details>
-            <summary>Can I repeat a birthday on the lunar calendar?</summary>
-            <p>When creating an event, turn on Lunar Calendar and set it to repeat yearly. Nalo displays the corresponding Gregorian date each year using the Korean lunar calendar.</p>
+          <details id="duplicates">
+            <summary>Why are two holidays on one day, or why is a name missing?</summary>
+            <p>Nalo shows the same holiday once when it matches a visible, read-only holiday calendar for the same country and date. Different holidays on the same day both appear. Personal events and reminders stay in place.</p>
+            <p>“Subscribed calendars only” turns off built-in holidays. Disable “Show holiday names” to keep just the highlight. “Off” hides both names and highlights. The subscription itself stays intact.</p>
           </details>
-          <details>
-            <summary>Does turning off backup delete my files?</summary>
-            <p>Existing files stay in place. Turn off automatic backups in Nalo under Settings → Backup, Import &amp; Export. To remove existing files, delete them separately in Files or Google Drive. Disconnecting Google also leaves your files in place.</p>
+          <details id="input">
+            <summary>How can I add an event from a sentence or photo?</summary>
+            <p>Type or paste a sentence into the title of a new event. You can also choose “Photo/PDF” or share content from another app to Nalo. After sharing, open Nalo and check the title, year, time and end date before saving.</p>
+          </details>
+          <details id="widgets">
+            <summary>Why does a widget show old events?</summary>
+            <p>Check that Nalo shows current events and review the calendars and lists selected when editing the widget. Nalo requests a refresh when you save. The system decides when to display the update, so it may take a moment.</p>
+          </details>
+          <details id="notifications">
+            <summary>Why am I not getting notifications?</summary>
+            <p>In your device settings, open Notifications → Nalo. Check permissions, sounds, banners and any active Focus. In Nalo, open <strong>Settings → Notifications → Permissions &amp; Test</strong> and tap “Send Test Notification”.</p>
+          </details>
+          <details id="lunar">
+            <summary>Can a birthday repeat on the lunar calendar?</summary>
+            <p>In a new event, choose “Lunar” and turn on “Repeat yearly on this lunar date”. Each year, Nalo shows the corresponding Gregorian date based on the Korean lunar calendar.</p>
+          </details>
+          <details id="backups">
+            <summary>When do automatic backups run?</summary>
+            <p>In <strong>Settings → Backups &amp; Files</strong>, turn on iCloud Drive backups and choose a folder. The first time you connect Google Drive, automatic backups turn on if the backup list is empty. If there are backups, you can restore one or start with the data on this device.</p>
+            <p>Automatic backups run once on days you use Nalo and your data has changed. Once uploads are confirmed, Nalo keeps the latest 3 backups from the same installation. For iCloud Drive, this applies to automatic backups in the selected folder.</p>
+          </details>
+          <details id="restore">
+            <summary>How do I restore data on a new device?</summary>
+            <p>In <strong>Settings → Backups &amp; Files</strong>, tap “Restore from Backup” and select your JSON file. For Google Drive, connect the same account and choose “Find a Backup to Restore” or “Drive Backups”.</p>
+            <p>A normal restore merges local data and history and applies your saved settings. Sync the original events from each connected account again.</p>
+          </details>
+          <details id="delete">
+            <summary>Does turning off backups or disconnecting delete my files?</summary>
+            <p>Your files stay in place. Turn off automatic backups in <strong>Settings → Backups &amp; Files</strong>. For Google Drive, “Disconnect This Device” signs you out on this device.</p>
+            <p>Remove existing files in Files or your cloud service. To revoke Google access and empty the trash, see <a href="./privacy.html#delete">how to disconnect and delete data</a>.</p>
           </details>
         </section>
       </div>
